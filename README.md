@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Ekta (@1tagupta)
 
-I'm the founder of **[Witrame](https://witrame.com)**, a go-to-market agency, and I build the **sales systems behind outbound**.
+I'm the founder of **[Witrame](https://witrame.com)**, a go-to-market agency, and the builder of **[Vachyam](https://vachyam.com)**, an AI SDR that turns replies into booked meetings. I build the **sales systems behind outbound**.
 My work sits at the intersection of **GTM strategy, email infrastructure, data and AI automation**.
 
 ### 🧩 Core stack
@@ -22,6 +22,7 @@ My work sits at the intersection of **GTM strategy, email infrastructure, data a
 
 ### 🔍 What I build
 
+- 🗣️ **[Vachyam](https://vachyam.com):** an AI SDR that answers every lead reply in minutes and follows up until they book a call. Live for cold email; AI calls, SMS and WhatsApp are in testing; inbound website leads and calls come next, all in one inbox
 - 📬 **Cold email infrastructure:** a self-hosted sending platform with campaigns, sequences, a unified inbox, reply categorization and bounce handling
 - 🛠️ **Inbox & domain operations:** bulk create, rename, test and repair sending inboxes and domains
 - 🧹 **Lead data:** list cleaning, enrichment and research pipelines that make a raw list safe to send to
@@ -34,12 +35,13 @@ My work sits at the intersection of **GTM strategy, email infrastructure, data a
 - **Backend:** Node.js, Express, PostgreSQL
 - **Email:** SMTP, IMAP, SPF / DKIM / DMARC, Nodemailer, ImapFlow
 - **AI:** Claude API, Claude Code skills & agents
+- **Voice & messaging:** Telnyx, Deepgram, Cartesia, Pipecat, Cal.com
 - **Infra:** self-hosting, Cloudflare Tunnel & Access, auto-deploy on push
 
 ### 🚀 Current focus
 
 - Deliverability you can measure: inbox placement, bounce and reply signals in one place
-- AI that reads replies and routes them, so no warm lead goes quiet
+- **Vachyam:** AI that reads replies, answers them and follows up, so no warm lead goes quiet
 - Turning agency playbooks into reusable tools
 
 ### 🤝 Open to
